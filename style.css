@@ -1,0 +1,96 @@
+body{
+    background-image: url(background.jpg);
+}
+.scene{
+    perspective: 1900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.mc{
+      width: 450px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+       transform: translate(-50%, -50%);
+      z-index: 1;
+      }
+      .mc img{
+        width: 100%;
+        
+      }
+    .banner{
+    width: 220px;
+    height: 300px;
+    transform-style: preserve-3d;
+    position: relative;
+    transform: rotateX(-10deg);
+    animation: rotateBanner 20s linear infinite;
+    z-index: 2;
+}
+
+@keyframes rotateBanner {
+   0%{
+        transform: rotateX(10deg) rotateY(0deg);
+    } 25%{
+        transform: rotateX(10deg) rotateY(90deg);
+    } 50%{
+        transform: rotateX(10deg) rotateY(180deg);
+    } 75%{
+        transform: rotateX(10deg) rotateY(270deg);
+    } 100%{
+        transform: rotateX(10deg) rotateY(360deg);
+    }
+    
+}
+
+.card{
+    position: absolute;
+    width: 220px;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card:nth-child(1){
+    transform: rotateY(0deg) translateZ(450px);
+}
+.card:nth-child(2){
+    transform: rotateY(60deg) translateZ(450px);
+}
+.card:nth-child(3){
+    transform: rotateY(120deg) translateZ(450px);
+}
+.card:nth-child(4){
+    transform: rotateY(180deg) translateZ(450px);
+}
+.card:nth-child(5){
+    transform: rotateY(240deg) translateZ(450px);
+}
+.card:nth-child(6){
+    transform: rotateY(300deg) translateZ(450px);
+}
+
+.text{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  pointer-events: none;
+  white-space: nowrape;
+}
+.text h1{
+    margin: 0;
+    font-family: "Boldonse", system-ui;
+    font-weight: 700;
+    font-size: clamp(15rem, 10vw, 15rem);
+    line-height: 0.9;
+    color: rgba(255, 255, 255, 0.22);
+    }
+
